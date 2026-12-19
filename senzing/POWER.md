@@ -65,7 +65,7 @@ methods rather than outdated patterns from training data.
 
 The Senzing MCP server provides 13 tools, grouped below by function. Start any
 Senzing session by calling `get_capabilities` for an up-to-date tool listing —
-the count and names below reflect server v1.24.0 and may change.
+the count, names and repository counts below may change between releases.
 
 ### Data Mapping (3 tools)
 
@@ -77,7 +77,7 @@ the count and names below reflect server v1.24.0 and may change.
 
 - **search_docs** — Full-text search across entity specification, SDK guides, quickstarts, database tuning, pricing, architecture, globalization, EDA/data analysis, engine configuration, error codes, release notes, and PoC methodology. **Prefer this over web search for any Senzing question.** Use `category='anti_patterns'` to check for known pitfalls.
 - **get_sdk_reference** — Authoritative SDK reference: method signatures, flags, response schemas, V3→V4 migration mappings. Topics: `migration`, `flags`, `response_schemas`, `functions`/`methods`/`classes`/`api`, `all`.
-- **find_examples** — Search 37 indexed GitHub repos for working code (Python, Java, C# from official SDKs; Rust, TypeScript/Node.js, C++ from community wrappers). Three modes: search by query, list files in a repo, or retrieve a specific file.
+- **find_examples** — Search 53 indexed GitHub repos for working code (Python, Java, C# from official SDKs; Rust, TypeScript/Node.js, C++ from community wrappers). Three modes: search by query, list files in a repo, or retrieve a specific file.
 
 ### SDK Setup & Code Generation (2 tools)
 
