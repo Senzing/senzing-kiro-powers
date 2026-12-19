@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The changelog format is based on [Keep a Changelog] and [CommonMark].
 This project adheres to [Semantic Versioning].
 
+## [1.0.2] - 2026-12-19
+
+### Changed in 1.0.2
+
+- Added C++ (community-maintained SDK) to the `find_examples`, `sdk_guide` and `generate_scaffold` language lists; `sdk_guide` and `reporting_guide` now cover 6 languages
+
 ## [1.0.1] - 2026-06-09
 
 ### Changed in 1.0.1
