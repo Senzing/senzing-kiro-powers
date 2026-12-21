@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The changelog format is based on [Keep a Changelog] and [CommonMark].
 This project adheres to [Semantic Versioning].
 
+## [Unreleased]
+
+### Security in Unreleased
+
+- Added a "PII stays local" critical rule to POWER.md, matching the Senzing
+  plugins and skill: records never leave the user's machine, only local tools
+  touch record data, and real records are never pasted into a hosted MCP tool
+  call
+
 ## [1.0.1] - 2026-06-09
 
 ### Changed in 1.0.1
