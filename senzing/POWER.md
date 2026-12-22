@@ -206,6 +206,7 @@ These rules are non-negotiable. Violating them produces incorrect output.
 3. **Check anti-patterns first** — before recommending installation or deployment: `search_docs(query="topic", category="anti_patterns")`.
 4. **MCP first for all Senzing questions** — `search_docs` covers pricing, architecture, deployment, SDK, database tuning, globalization, and more. It reflects current releases — prefer it over training knowledge.
 5. **Discover tools dynamically** — call `get_capabilities` rather than assuming tool names from this file or training data.
+6. **PII stays local** — the user's records never leave their machine. Only touch them with local tools: SDK code or scripts you run locally, and the script `analyze_record` returns. Never paste real records or row-level values into a hosted MCP tool call (`mapping_workflow` takes field names and schema, not records), and never into `submit_feedback`.
 
 ## Best Practices
 
