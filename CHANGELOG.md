@@ -14,6 +14,11 @@ This project adheres to [Semantic Versioning].
   touch record data, and real records are never pasted into a hosted MCP tool
   call
 
+### Changed in Unreleased
+
+- Added C++ (community-maintained SDK) to the `find_examples`, `sdk_guide` and `generate_scaffold` language lists; `sdk_guide` and `reporting_guide` now cover 6 languages
+- Updated the `find_examples` repo count to 53, and dropped the stale "server v1.24.0" pin from the tool-count note
+
 ## [1.0.1] - 2026-06-09
 
 ### Changed in 1.0.1

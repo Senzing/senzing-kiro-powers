@@ -65,7 +65,7 @@ methods rather than outdated patterns from training data.
 
 The Senzing MCP server provides 13 tools, grouped below by function. Start any
 Senzing session by calling `get_capabilities` for an up-to-date tool listing —
-the count and names below reflect server v1.24.0 and may change.
+the count, names and repository counts below may change between releases.
 
 ### Data Mapping (3 tools)
 
@@ -77,12 +77,12 @@ the count and names below reflect server v1.24.0 and may change.
 
 - **search_docs** — Full-text search across entity specification, SDK guides, quickstarts, database tuning, pricing, architecture, globalization, EDA/data analysis, engine configuration, error codes, release notes, and PoC methodology. **Prefer this over web search for any Senzing question.** Use `category='anti_patterns'` to check for known pitfalls.
 - **get_sdk_reference** — Authoritative SDK reference: method signatures, flags, response schemas, V3→V4 migration mappings. Topics: `migration`, `flags`, `response_schemas`, `functions`/`methods`/`classes`/`api`, `all`.
-- **find_examples** — Search 37 indexed GitHub repos for working code (Python, Java, C# from official SDKs; Rust, TypeScript/Node.js from community wrappers). Three modes: search by query, list files in a repo, or retrieve a specific file.
+- **find_examples** — Search 53 indexed GitHub repos for working code (Python, Java, C# from official SDKs; Rust, TypeScript/Node.js, C++ from community wrappers). Three modes: search by query, list files in a repo, or retrieve a specific file.
 
 ### SDK Setup & Code Generation (2 tools)
 
-- **sdk_guide** — Guided SDK setup across 5 platforms (Linux apt, Linux yum, macOS, Windows, Docker) and 5 languages (Python, Java, C# official; Rust, TypeScript/Node.js community). Topics: install, configure, load, export, redo, initialize, search, stewardship, delete, information, error_handling, full_pipeline — with decision trees, anti-patterns, and direct package download links for firewalled environments.
-- **generate_scaffold** — Generates SDK scaffold code from real indexed GitHub snippets with source URLs for provenance. 10 workflows (initialize, configure, add_records, delete, query, redo, stewardship, information, error_handling, full_pipeline) in Python, Java, C# (official V4); Rust, TypeScript/Node.js (community); or Python V3.
+- **sdk_guide** — Guided SDK setup across 5 platforms (Linux apt, Linux yum, macOS, Windows, Docker) and 6 languages (Python, Java, C# official; Rust, TypeScript/Node.js, C++ community). Topics: install, configure, load, export, redo, initialize, search, stewardship, delete, information, error_handling, full_pipeline — with decision trees, anti-patterns, and direct package download links for firewalled environments.
+- **generate_scaffold** — Generates SDK scaffold code from real indexed GitHub snippets with source URLs for provenance. 10 workflows (initialize, configure, add_records, delete, query, redo, stewardship, information, error_handling, full_pipeline) in Python, Java, C# (official V4); Rust, TypeScript/Node.js, C++ (community); or Python V3.
 
 ### Sample Data (1 tool)
 
@@ -90,7 +90,7 @@ the count and names below reflect server v1.24.0 and may change.
 
 ### Reporting & Visualization (1 tool)
 
-- **reporting_guide** — Guided reporting and visualization for entity resolution results. Provides SDK patterns for data extraction (5 languages), SQL analytics queries for aggregate reports, data mart schema (SQLite/PostgreSQL), visualization concepts, and anti-patterns. Topics: `export`, `reports`, `entity_views`, `data_mart`, `dashboard`, `graph`, `quality`, `evaluation`.
+- **reporting_guide** — Guided reporting and visualization for entity resolution results. Provides SDK patterns for data extraction (6 languages, C++ included), SQL analytics queries for aggregate reports, data mart schema (SQLite/PostgreSQL), visualization concepts, and anti-patterns. Topics: `export`, `reports`, `entity_views`, `data_mart`, `dashboard`, `graph`, `quality`, `evaluation`.
 
 ### Troubleshooting (1 tool)
 
